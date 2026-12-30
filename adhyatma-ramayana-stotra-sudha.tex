@@ -1,0 +1,71 @@
+% !TeX program = XeLaTeX
+% अध्यात्मरामायणस्तोत्रसुधा: the stotras, stutis and upadeśas of the Adhyātma Rāmāyaṇa, in the order of the kāṇḍas.
+%   latexmk -xelatex adhyatma-ramayana-stotra-sudha.tex
+\documentclass[oneside,openany,12pt]{book}
+\usepackage{etoolbox}
+\newbool{kindle}
+\newbool{print}
+\usepackage[top=1.5cm, bottom=1.8cm, left=1.5cm, right=1.5cm,paperwidth=148mm,paperheight=210mm]{geometry}
+\input{preamble}
+\begin{document}
+\Large\setmainfont[Script=Devanagari,Mapping=tex-text]{Sanskrit 2003}
+\begin{titlepage}
+\devatatitle[.38]{rama}
+\centering\vspace*{.09\paperheight}
+{\fontsize{44}{56}\selectfont अध्यात्मरामायण-\\[8pt]स्तोत्रसुधा\par}
+\end{titlepage}
+\pagenumbering{arabic}
+\tableofcontents
+\begin{center}
+\devataplate{rama}
+\part{बालकाण्डः}
+\input{"kanda-1/RamaHrdayam.tex"}
+\input{"kanda-1/KausalyakrtaRamaStotram.tex"}
+\input{"kanda-1/AhalyakrtaRamaStotram.tex"}
+\input{"kanda-1/JanakakrtaRamaStuti.tex"}
+\input{"kanda-1/ParashuramakrtaRamaStotram.tex"}
+\part{अयोध्याकाण्डः}
+\input{"kanda-2/NaradaRamaSamvada.tex"}
+\input{"kanda-2/RamaSambhashanam.tex"}
+\input{"kanda-2/LakshmanaSambhashanam.tex"}
+\input{"kanda-2/ValmikiRamaSthanaVarnanam.tex"}
+\input{"kanda-2/Vasishthopadesha.tex"}
+\part{अरण्यकाण्डः}
+\input{"kanda-3/ViradhakrtaRamaStotram.tex"}
+\input{"kanda-3/SutikshnakrtaRamaStotram.tex"}
+\input{"kanda-3/AgastyakrtaRamaStuti.tex"}
+\input{"kanda-3/JnanaVijnanopadesha.tex"}
+\input{"kanda-3/JatayukrtaRamaStotram.tex"}
+\input{"kanda-3/KabandhakrtaRamaStotram.tex"}
+\input{"kanda-3/NavavidhabhaktiVarnanam.tex"}
+\part{किष्किन्धाकाण्डः}
+\input{"kanda-4/SugrivakrtaRamaStotram.tex"}
+\input{"kanda-4/TaraTattvopadesha.tex"}
+\input{"kanda-4/KriyaYoga.tex"}
+\input{"kanda-4/RamavataraRahasyam.tex"}
+\input{"kanda-4/SvayamprabhaMoksha.tex"}
+\input{"kanda-4/Chandramopadesha.tex"}
+\part{सुन्दरकाण्डः}
+\input{"kanda-5/RamakathaKathanam.tex"}
+\input{"kanda-5/HanumatSambhashanam.tex"}
+\part{युद्धकाण्डः}
+\input{"kanda-6/VibhishanakrtaRamaStotram.tex"}
+\input{"kanda-6/ShukaSambhashanam.tex"}
+\input{"kanda-6/KalanemiSambhashanam.tex"}
+\input{"kanda-6/KumbhakarnaSambhashanam.tex"}
+\input{"kanda-6/NaradaStuti.tex"}
+\input{"kanda-6/MandodariRavanaSamvada.tex"}
+\input{"kanda-6/Lakshmanopadesha.tex"}
+\input{"kanda-6/DevaStuti.tex"}
+\input{"kanda-6/BharadwajakrtaRamaStuti.tex"}
+\input{"kanda-6/ShivakrtaRamaStuti.tex"}
+\part{उत्तरकाण्डः}
+\input{"kanda-7/AgastyaDwaraRamaSwarupaKathanam.tex"}
+\input{"kanda-7/RavanaSanatkumaraSamvadaKatha.tex"}
+\input{"kanda-7/RamaGita.tex"}
+\input{"kanda-7/Valmikyopadesha.tex"}
+\input{"kanda-7/ValiSugrivaKatha.tex"}
+\input{"kanda-7/Ramopadesha-UttaraKanda.tex"}
+\end{center}
+\input{colophon}
+\end{document}
