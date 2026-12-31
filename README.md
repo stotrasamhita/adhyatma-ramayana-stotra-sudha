@@ -4,6 +4,10 @@ The stotras, stutis and upadeśas of the Adhyātma Rāmāyaṇa, 41 in all, one 
 
 The files were in [stotra-sangrahah](https://github.com/stotrasamhita/stotra-sangrahah), in `stotras/adhyatma-ramayana-stotras/`, from December 2017; their earlier history is there. The book was the compilation अध्यात्मरामायण-स्तोत्राणि. The full text is in [adhyatmaramayanam](https://github.com/stotrasamhita/adhyatmaramayanam).
 
+## Text
+
+The verses come from [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam); each carries its sarga and verse number as a comment (`%1-44`; `cd` for a second half), and the folder gives the kāṇḍa. **Correct a verse there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-exceptions.tsv` lists the verses that differ on purpose.
+
 ## Building
 
 ```bash
@@ -20,7 +24,7 @@ This repository has the complete collection. [स्तोत्रमहोद�
 python3 check_shared.py
 ```
 
-shows any whose text differs. **Correct a shared stotra in both.** When another one is taken into स्तोत्रमहोदधिः, add its line to `shared.tsv`.
+shows any whose text differs. Their verses are synced from the full text in both; **correct anything else in both.** When another one is taken into स्तोत्रमहोदधिः, add its line to `shared.tsv`.
 
 ## The stotras
 
