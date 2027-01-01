@@ -6,7 +6,7 @@ The files were in [stotra-sangrahah](https://github.com/stotrasamhita/stotra-san
 
 ## Text
 
-The verses come from [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam); each carries its sarga and verse number as a comment (`%1-44`; `cd` for a second half), and the folder gives the kāṇḍa. **Correct a verse there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-exceptions.tsv` lists the verses that differ on purpose.
+The verses come from [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam); each carries its sarga and verse number as a comment (`%1-44`; `cd` for a second half), and the folder gives the kāṇḍa. **Correct a verse there, not here:** once a day `sync_verses.py` of [stotra-utils](https://github.com/stotrasamhita/stotra-utils) copies the verses that have changed and pushes them to this repository. `source-exceptions.tsv` lists the verses that differ on purpose.
 
 ## Building
 
